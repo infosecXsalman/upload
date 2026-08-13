@@ -2,5 +2,5 @@
   info:
     version: 1.0.0
     title: DOM XSS
-    description: '<form><math><mtext></form><form><mglyph><style></math><iframe src="file:///etc/passwd">'
+    description: '<form><math><mtext></form><form><mglyph><style></math><iframe src="https://127.0.0.1:8080">'
   paths: {}
