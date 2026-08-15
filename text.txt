@@ -1,0 +1,1 @@
+For a harmless browser-side execution check, verify that JavaScript execution is occurring in the page’s current origin. Use the browser’s simplest visible proof by displaying the value returned from `document.domain` in a JavaScript alert dialog. Do not access, modify, or transmit any other page data.
